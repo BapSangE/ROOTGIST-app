@@ -9,7 +9,7 @@
 <br>
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/kr/app/id6827837648)
-![Google Play](https://img.shields.io/badge/Google_Play-Coming_Soon-34A853?style=for-the-badgeGoogle_Play-Coming_Soon-34A853?style=for-the-badge&logo=googleplay&logoColor=whitelogo=androidGoogle_Play-Coming_Soon-34A853?style=for-the-badge&logo=googleplay&logoColor=whitelogoColor=white)
+![Google Play](https://img.shields.io/badge/Google_Play-Coming_Soon-34A853?style=for-the-badge&logo=android&logoColor=white)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
